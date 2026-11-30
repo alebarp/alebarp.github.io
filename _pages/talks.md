@@ -9,11 +9,7 @@ author_profile: true
 * 2-4th December 2026, I am giving a talk and participating to the workshop [“Stein’s method and its statistical applications”](https://sites.google.com/essec.edu/steins-method-and-applications/programme?authuser=0), at ESSEC Business School, Cergy
 
 
-Theory and Methods Challenge Fortnights
-======
-* I won the call for the [Theory and Methods Challenge Fortnights](https://www.turing.ac.uk/research/theory-and-method-challenge-fortnights), which provides funding to organise a two-week intensive challenge on the geometry of data representations
-
-Workshops 
+Workshops (Interpretable AI, Statistics, and Geometry)
 ======
 
 * I co-organise monthly workshops with Chris Banerji on interpretable deep learning (usually at the Alan Turing Institute)
@@ -22,6 +18,12 @@ Workshops
    
 Previously, I also co-organised the [Topology and Geometry for Data interest group](https://www.turing.ac.uk/research/interest-groups/topology-and-geometry-data),
 and the **Philosophy of AI** seminars (a series of workshops on the philosophy of AI, exploring aspects such as the impact of AI on the art sector and the various notions of intelligence across scientific fields) at the Alan Turing Institute.
+
+
+
+Theory and Methods Challenge Fortnights
+======
+* I won the call for the [Theory and Methods Challenge Fortnights](https://www.turing.ac.uk/research/theory-and-method-challenge-fortnights), which provides funding to organise a two-week intensive challenge on the geometry of data representations
 
 
 
