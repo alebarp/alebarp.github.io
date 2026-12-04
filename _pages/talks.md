@@ -29,6 +29,8 @@ Theory and Methods Challenge Fortnights
 
 Some previous talks
 ======
+* 2-4th December 2026, I am giving a talk and participating to the workshop [“Stein’s method and its statistical applications”](https://sites.google.com/essec.edu/steins-method-and-applications/programme?authuser=0), at ESSEC Business School, Cergy
+  
 * 17th September 2026 - delivered the [CERMICS (École nationale des ponts et chaussées)](https://cermics-lab.enpc.fr/) seminar
 
 * 1st June 2026 - participating in the [Stein's Method meets Statistical Learning](https://cermics-lab.enpc.fr/workshop-computational-methods-for-probability-distributions-on-manifolds-paris-2026/) workshop in Banff International Research Station
